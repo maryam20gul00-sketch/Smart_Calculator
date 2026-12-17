@@ -1,0 +1,4 @@
+# Developer dependencies (tests + linting). Installs the app requirements too.
+-r requirements.txt
+pytest>=8.4,<10.0
+ruff>=0.14,<1.0

@@ -1,0 +1,34 @@
+# Smart Calculator — Streamlit configuration
+# Native theming lives here so widgets inherit the brand before any CSS is
+# applied. Contains no secrets.
+
+[client]
+# Hide Streamlit's developer toolbar/menu for a cleaner, product-like page.
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "dark"
+primaryColor = "#7C5CFF"
+backgroundColor = "#070B18"
+secondaryBackgroundColor = "#101830"
+textColor = "#F1F5F9"
+borderColor = "#26324F"
+linkColor = "#A5B4FC"
+greenColor = "#34D399"
+redColor = "#FB7185"
+yellowColor = "#FBBF24"
+
+# Typography: Inter for body text, Space Grotesk for headings and the result.
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Space Grotesk':https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap"
+
+# Shape and spacing.
+baseRadius = "16px"
+buttonRadius = "14px"
+baseFontSize = 16
+showWidgetBorder = true
+paddingTop = "1.25rem"
+paddingBottom = "2.5rem"

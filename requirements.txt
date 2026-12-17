@@ -1,0 +1,2 @@
+# Runtime dependencies for Smart Calculator.
+streamlit>=1.68.0,<2.0.0
