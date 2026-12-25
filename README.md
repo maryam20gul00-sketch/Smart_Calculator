@@ -11,6 +11,8 @@ newest-first history of successful calculations for the current session.
 The calculation logic lives in a small, framework-free domain layer, so it can
 be reused or tested without Streamlit.
 
+Streamlit Link: https://smartcalculator-jtdnsy7crefvwhobagxnoe.streamlit.app/
+
 | | |
 | --- | --- |
 | **Language / runtime** | Python 3.11+ (developed and tested on Python 3.14) |
